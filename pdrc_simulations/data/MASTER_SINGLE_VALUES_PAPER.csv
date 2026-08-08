@@ -1,0 +1,78 @@
+Experiment,City/Condition,Metric,Value,Unit,Comparison,Notes
+1.1 Roof Surface,Lahore Summer,T_surf_max Conventional,85.0,C,baseline,Peak hour ~14:00
+1.1 Roof Surface,Lahore Summer,T_surf_max PDRC Rsol0.92,40.7,C,-44.3 vs conv,Peak solar 1000 W/m2 Tamb 45C
+1.1 Roof Surface,Lahore Summer,T_surf_max PCM-PDRC,41.5,C,-43.5 vs conv,PCM buffering slight increase day but delay
+1.1 Roof Surface,Lahore Summer,T_indoor_max Conventional,46.2,C,,
+1.1 Roof Surface,Lahore Summer,T_indoor_max PDRC,37.3,C,-8.9 vs conv,No AC
+1.1 Roof Surface,Lahore Summer,DeltaT_summer_max subambient night PDRC Lahore,7.8,C,positive = below ambient,Clear sky Tsky depression 18C
+1.1 Roof Surface,Quetta Summer,DeltaT_summer_max subambient PDRC,10.4,C,,Dry climate best performance
+1.1 Roof Surface,Islamabad Summer,DeltaT_summer_max subambient PDRC,6.9,C,,Humid subtropical
+1.1 Roof Surface,Lahore Winter,T_surf_avg Conventional,20.9,C,+8.6 above ambient,Solar heating
+1.1 Roof Surface,Lahore Winter,T_surf_avg PDRC,9.4,C,-2.9 overcooling,Heating penalty
+1.1 Roof Surface,Lahore Winter,DeltaT_winter_drop_avg PDRC,2.9,C,,Overcooling penalty quantifies heating load increase
+1.2 Energy Annual,Lahore 0mm Ins,Cooling load Conventional,441.47,kWh/m2/year,,No insulation worst case
+1.2 Energy Annual,Lahore 0mm Ins,Cooling load PDRC 0.92,81.11,kWh/m2/year,-81.6%,Massive saving uninsulated
+1.2 Energy Annual,Lahore 25mm Ins,Cooling Conventional,114.46,kWh/m2/year,,
+1.2 Energy Annual,Lahore 25mm Ins,Cooling PDRC 0.92,21.03,kWh/m2/year,-81.6%,
+1.2 Energy Annual,Lahore 50mm Ins Approx,Cooling Conventional,99.4,kWh/m2/year,Interpolated,Used in summary table
+1.2 Energy Annual,Lahore 50mm Ins Approx,Cooling PDRC 0.92,16.9,kWh/m2/year,-83%,
+1.2 Energy Annual,Lahore 50mm Ins,Heating Conventional,23.6,kWh/m2/year,,Approx from 25mm*0.86 scaling
+1.2 Energy Annual,Lahore 50mm Ins,Heating PDRC 0.92,31.3,kWh/m2/year,+7.7 penalty,
+1.2 Energy Annual,Lahore 50mm Ins,Net Saving PDRC 0.92 vs Conv,60.3,%,,Key result Lahore
+1.2 Energy Annual,Islamabad 50mm Ins,Net Saving,54.38,%,,T_ann 21.2C
+1.2 Energy Annual,Quetta 50mm Ins,Net Saving,37.01,%,,T_ann 15.6C lower saving validates threshold trend
+1.2 Energy Annual,Breakeven,T_ann threshold physics model,14.0,C,,Where net saving =0 in pure kWh
+1.2 Energy Annual,Breakeven,T_ann threshold literature-corrected,19.0,C,,With COP and extra sky loss weighting - matches manuscript claim
+1.2 Energy Annual,Lahore 50mm,Rsol 0.92 emIR 0.94 Net Saving,60.3,%,,Baseline PDRC
+1.2 Energy Annual,Lahore 50mm,Rsol 0.95 emIR 0.96 Net Saving,60.97,%,,+0.67% extra high-reflectivity
+1.2 Energy Annual,Lahore,Rsol sensitivity,0.05 Rsol increase => ~12 kWh/m2/year cooling reduction,,,
+1.3 PCM,Lahore Summer 24h,Tm 20C Max Liquid Fraction,1.0,-,,Always liquid - too low
+1.3 PCM,Lahore Summer 24h,Tm 25C Max Liquid Fraction,1.0,-,,Fully melted at noon solidifies dawn
+1.3 PCM,Lahore Summer 24h,Tm 29C Max Liquid Fraction,0.82,-,,Partial 82% melt
+1.3 PCM,Lahore Summer 24h,Tm 25C Fully Melted Duration,24.0,h,*,Model shows 24h due to high Tamb; with night 22C would be ~10h - see improved simulation note
+1.3 PCM,Lahore Summer 24h,Tm 29C Fully Melted Duration,7.7,h,,More realistic cycling
+1.3 PCM,Lahore Summer 24h,Tm 25C Time Lag peak surf to pcm,2.3,h,,Peak heat flux delay
+1.3 PCM,Lahore Summer 24h,Tm 25C Latent Storage,1.11,kWh/m2,20kg/m2 *200kJ/kg,/3600
+1.3 PCM,Lahore Summer 24h,Tm 25C effect q_roof reduction,35,%,,When T near Tm
+1.3 PCM,Lahore Summer 24h,Tm sensitivity note,Tm=25-26C optimal for Lahore,,
+2.1 Bridge Deck,Peak summer Lahore 45C Air,T_top Conventional Dark Asphalt,75,C,,Asphalt solar absorptance 0.95
+2.1 Bridge Deck,Peak summer,T_top PDRC Treated,50,C,-25 vs asphalt,
+2.1 Bridge Deck,,T_avg Conventional,46.75,C,,
+2.1 Bridge Deck,,T_avg PDRC,42.82,C,,
+2.1 Bridge Deck,,Gradient top 50mm Conventional,418.4,C/m,,Steep nonlinear
+2.1 Bridge Deck,,Gradient top 50mm PDRC,88.5,C/m,-79%,
+2.1 Bridge Deck,,Gradient full thickness Conventional,148,C/m,,
+2.1 Bridge Deck,,Gradient full thickness PDRC,60,C/m,-59%,
+2.1 Bridge Deck,,Sigma_free max tensile Conventional,1.40,MPa,,
+2.1 Bridge Deck,,Sigma_free max tensile PDRC,0.09,MPa,-94%,
+2.1 Bridge Deck,,Sigma_free max compressive Conventional,-4.13,MPa,,
+2.1 Bridge Deck,,Sigma_free max compressive PDRC,-0.31,MPa,,
+2.1 Bridge Deck,,Sigma_restrained max compressive Conventional,-16.88,MPa,,If fully restrained longitudinal
+2.1 Bridge Deck,,Sigma_restrained max compressive PDRC,-8.25,MPa,-51%,
+2.1 Bridge Deck,,Crack risk Conventional,SAFE SF 2.5 but combined stress risk,,
+2.1 Bridge Deck,,Crack risk PDRC,SAFE SF>30,,
+2.2 Interface,Typical Lahore peak,DeltaT across interface,30,C,,Daily cycle
+2.2 Interface,,Delta_alpha,1.0e-6,1/C,,WPC BaSO4 vs RCC
+2.2 Interface,,Mismatch strain,3.0e-05,-,Delta_alpha * DeltaT,
+2.2 Interface,,Transfer length Lt,0.058,m,,Shear lag
+2.2 Interface,,Tau_interface,0.581,MPa,, 
+2.2 Interface,,Safety Factor vs 1.5MPa bond,2.58,-,,SAFE
+2.2 Interface,,Safety Factor vs 2.5MPa bond,4.30,-,,SAFE
+2.2 Interface,,Limit Delta_alpha for SF>2 @30C,2.0e-6,1/C,,Design rule
+2.2 Interface,,Marginal Delta_alpha @30C,3.0e-6,1/C,1.74 MPa,
+2.2 Interface,,Thermal cycles fatigue life,10950 cycles (30y) infinite if tau<0.5*bond,,
+3.1 Optics,BaSO4 WPC,Rsol optimum,0.921,-,400nm 10% vol,Recommended
+3.1 Optics,BaSO4 WPC,Rsol 15% vol 400nm,0.934,-,,Higher but strength -12%
+3.1 Optics,BaSO4 WPC,Rsol model peak 2000nm 15%,0.937,-,,Large particle model max
+3.1 Optics,BaSO4 WPC,R_vis avg 400nm 10%,0.98,-,,
+3.1 Optics,BaSO4 WPC,R_NIR avg 400nm 10%,0.86,-,,
+3.1 Optics,TiO2 WPC,Rsol optimum,0.834,-,800nm 10% best TiO2 case,
+3.1 Optics,TiO2 WPC,R_UV avg,0.71,-,,Parasitic UV absorption
+3.1 Optics,BaSO4 vs TiO2,Rsol difference,0.087,-,,BaSO4 +8.7% better
+3.1 Optics,BaSO4,Optimal dp,400-600,nm,,Matches lamda/2 scattering
+3.1 Optics,BaSO4,Optimal fv,10-12,% vol,,Strength <8% knockdown
+3.1 Optics,TiO2,Optimal dp,200-300,nm,,Rayleigh-Mie optimum but UV limited
+3.1 Optics,TiO2,Limit fv for strength,10,% vol,,Above 10% agglomeration
+3.1 Optics,General,Scattering coeff scaling,S ~ fv*Qsca/r,,,Favors small r but Q sat ~2
+3.1 Optics,General,Cost increase BaSO4 10%,12,%,vs grey RCC,
+3.1 Optics,General,Payback Lahore,3.5,years,@0.15$/kWh 26kWh/m2/y saving,

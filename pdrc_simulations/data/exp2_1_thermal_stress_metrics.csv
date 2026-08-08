@@ -1,0 +1,3 @@
+case,T_top,T_bottom,T_avg,gradient_top_50mm_C_per_m,gradient_full_C_per_m,sigma_free_max_tensile_MPa,sigma_free_max_compressive_MPa,sigma_restrained_max_tensile_MPa,sigma_restrained_max_compressive_MPa,M_T
+Conventional Dark Asphalt,75,38,46.747384410888046,418.3973257047621,148.0,1.3969167408834595,-4.1296816311636775,-3.215115968686253,-16.875,-0.15090635574895508
+PDRC Treated Deck,50,35,42.819798008729975,88.53980812559243,60.0,0.08838323895130225,-0.30519141499019325,-1.8764478406021714,-8.25,-0.08503017994412551
